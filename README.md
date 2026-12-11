@@ -57,7 +57,7 @@ Stack: Tauri 2 + React + TypeScript on the front, Rust underneath, SQLite for st
 
 | Server | What it is |
 | --- | --- |
-| [UwUMail Server](https://github.com/MinifyX/UwUMail-Server) | Self-hosted mail server in one container, with spam filter, admin portal and [webmail](https://github.com/MinifyX/UwUMail-Webmail) |
+| [UwUMail Server](https://github.com/MinifyX/UwUMail-Server) | Self-hosted mail server in one container, with spam filter, admin portal, [webmail](https://github.com/MinifyX/UwUMail-Webmail) and an optional news reader for RSS/Atom/JSON feeds |
 | [UwULock Server](https://github.com/MinifyX/UwULock-Server) | Bitwarden-compatible password server like Vaultwarden, with its own web vault; the official Bitwarden apps keep working (beta) |
 | [UwUSync Server](https://github.com/MinifyX/UwUSync-Server) | The sync server for UwUSSH and UwURDP: a dumb, encrypted mailbox that can't read what it stores |
 | [UwUAuth Server](https://github.com/MinifyX/UwUAuth-Server) | Identity server for a family or small office: OIDC, LDAP, SCIM and pairing with the suite (beta) |
