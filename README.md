@@ -25,7 +25,7 @@ My open stream tooling lives in **[Mini's Stream Suite](https://github.com/Minif
 
 Next to streaming I build small apps for myself, because every other program annoyed me. Just for fun, mostly written with AI, no telemetry, no subscription, free to use and fork (GPL-3.0 for the apps, AGPL-3.0 for the servers). Every app comes with **Nyu**, the pink sticker cat, always with a round UwU face.
 
-Stack: Tauri 2 + React + TypeScript on the front, Rust underneath, SQLite for storage, self-hosted servers where it makes sense.
+Stack: mostly Tauri 2 + React + TypeScript on the front (UwUNotes is native Rust since 1.0), Rust underneath, SQLite for storage, self-hosted servers where it makes sense.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUMail-Client/main/brand/uwumail-app-icon.svg" width="56" alt="UwUMail">
@@ -39,17 +39,18 @@ Stack: Tauri 2 + React + TypeScript on the front, Rust underneath, SQLite for st
   <img src="https://raw.githubusercontent.com/MinifyX/UwUSync-Server/main/brand/uwusync-app-icon.svg" width="56" alt="UwUSync">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUAuth-Server/main/brand/uwuauth-app-icon.svg" width="56" alt="UwUAuth">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUStatus/main/web/public/favicon.svg" width="56" alt="UwUStatus">
+  <img src="https://uwu.minifyx.de/assets/img/brand/uwudocs-app-icon.svg" width="56" alt="UwUDocs">
 </p>
 
 **Apps**
 
 | App | What it is |
 | --- | --- |
-| [UwUMail](https://github.com/MinifyX/UwUMail-Client) | Mail app for Windows, macOS, Linux, Android and iPhone: IMAP/SMTP/JMAP, Microsoft and Google accounts, calendar, contacts, labels, AI only if you want it |
+| [UwUMail](https://github.com/MinifyX/UwUMail-Client) | Mail app for Windows, macOS, Linux, Android and iPhone: IMAP/SMTP/JMAP, Microsoft and Google accounts, calendar, contacts, labels, parcels and receipts with UwUMail Server, AI only if you want it |
 | [UwUSSH](https://github.com/MinifyX/UwUSSH-Client) | SSH/SFTP client with an encrypted vault and sync, tunnels and AI commands in the beta, plus **UwUKeygen** for SSH keys |
-| [UwURDP](https://github.com/MinifyX/UwURDP-Client) | Remote desktop client on IronRDP with RDCMan import, file clipboard and drive redirection (beta) |
-| [UwULock](https://github.com/MinifyX/UwULock-Client) | Password manager for UwULock Server, Vaultwarden and Bitwarden: desktop, Android, iPhone and a browser extension (beta) |
-| [UwUNotes](https://github.com/MinifyX/UwUNotes-Client) | Text and code editor with Notepad++ manners: tabs, splits, file compare, time travel, Markdown preview |
+| [UwURDP](https://github.com/MinifyX/UwURDP-Client) | Remote desktop client on IronRDP with RDCMan import, RD Gateway, file clipboard and drive redirection (beta) |
+| [UwULock](https://github.com/MinifyX/UwULock-Client) | Password manager for UwULock Server, Vaultwarden and Bitwarden: desktop, Android, iPhone and a browser extension, with an SSH agent and canary items (beta) |
+| [UwUNotes](https://github.com/MinifyX/UwUNotes-Client) | Native text and code editor with Notepad++ manners: tabs, find in files, compare, built-in plugins, SFTP on your servers |
 | [UwUMirror](https://github.com/MinifyX/UwUMirror) | Screen mirroring receiver: AirPlay from iPhone, iPad and Mac, Android over wireless debugging (first beta) |
 | [UwUPulse](https://github.com/MinifyX/UwUPulse) | Heart rate from Apple Watch and BLE chest straps to OBS overlays, session recordings and a local API: desktop for macOS, Windows and Linux or an OBS Studio plugin, plus iPhone and Apple Watch, fully local, no cloud (MIT) |
 
@@ -57,11 +58,12 @@ Stack: Tauri 2 + React + TypeScript on the front, Rust underneath, SQLite for st
 
 | Server | What it is |
 | --- | --- |
-| [UwUMail Server](https://github.com/MinifyX/UwUMail-Server) | Self-hosted mail server in one container, with spam filter, admin portal, [webmail](https://github.com/MinifyX/UwUMail-Webmail) and an optional news reader for RSS/Atom/JSON feeds |
-| [UwULock Server](https://github.com/MinifyX/UwULock-Server) | Bitwarden-compatible password server like Vaultwarden, with its own web vault; the official Bitwarden apps keep working (beta) |
+| [UwUMail Server](https://github.com/MinifyX/UwUMail-Server) | Self-hosted mail server in one container, with spam filter, admin portal, [webmail](https://github.com/MinifyX/UwUMail-Webmail), parcels and receipts from mail, and an optional news reader for RSS/Atom/JSON feeds |
+| [UwULock Server](https://github.com/MinifyX/UwULock-Server) | Bitwarden-compatible password server like Vaultwarden, with its own web vault and a honeypot; the official Bitwarden apps keep working (beta) |
 | [UwUSync Server](https://github.com/MinifyX/UwUSync-Server) | The sync server for UwUSSH and UwURDP: a dumb, encrypted mailbox that can't read what it stores |
 | [UwUAuth Server](https://github.com/MinifyX/UwUAuth-Server) | Identity server for a family or small office: OIDC, LDAP, SCIM and pairing with the suite (beta) |
 | [UwUStatus](https://github.com/MinifyX/UwUStatus) | Uptime monitoring and status pages, a replacement for Uptime Kuma: many check types, alerts, satellites that check from outside (beta) |
+| [UwUDocs](https://github.com/MinifyX/UwUDocs) | Encrypted document server for invoices, doctor's letters and contracts: recognition without AI, search, intake from UwUMail and scanner folders (in the works) |
 
 Downloads, release notes and Nyu: **[uwu.minifyx.de](https://uwu.minifyx.de)**
 
