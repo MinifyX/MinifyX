@@ -36,7 +36,6 @@ Stack: mostly Tauri 2 + React + TypeScript on the front (UwUNotes is native Rust
   <img src="https://raw.githubusercontent.com/MinifyX/UwUNotes-Client/main/brand/uwunotes-app-icon.svg" width="56" alt="UwUNotes">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUMirror/main/brand/uwumirror-app-icon.svg" width="56" alt="UwUMirror">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUPulse/main/assets/icon.svg" width="56" alt="UwUPulse">
-  <img src="https://raw.githubusercontent.com/MinifyX/UwUSync-Server/main/brand/uwusync-app-icon.svg" width="56" alt="UwUSync">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUAuth-Server/main/brand/uwuauth-app-icon.svg" width="56" alt="UwUAuth">
   <img src="https://raw.githubusercontent.com/MinifyX/UwUStatus/main/web/public/favicon.svg" width="56" alt="UwUStatus">
   <img src="https://uwu.minifyx.de/assets/img/brand/uwudocs-app-icon.svg" width="56" alt="UwUDocs">
@@ -47,8 +46,8 @@ Stack: mostly Tauri 2 + React + TypeScript on the front (UwUNotes is native Rust
 | App | What it is |
 | --- | --- |
 | [UwUMail](https://github.com/MinifyX/UwUMail-Client) | Mail app for Windows, macOS, Linux, Android and iPhone: IMAP/SMTP/JMAP, Microsoft and Google accounts, calendar, contacts, labels, parcels and receipts with UwUMail Server, AI only if you want it |
-| [UwUSSH](https://github.com/MinifyX/UwUSSH-Client) | SSH/SFTP client with an encrypted vault and sync, tunnels and AI commands in the beta, plus **UwUKeygen** for SSH keys |
-| [UwURDP](https://github.com/MinifyX/UwURDP-Client) | Remote desktop client on IronRDP with RDCMan import, RD Gateway, file clipboard and drive redirection (beta) |
+| [UwUSSH](https://github.com/MinifyX/UwUSSH-Client) | SSH/SFTP client with an encrypted vault and sync through UwULock Server, tunnels and AI commands in the beta, plus **UwUKeygen** for SSH keys |
+| [UwURDP](https://github.com/MinifyX/UwURDP-Client) | Remote desktop client on IronRDP with RDCMan import, RD Gateway, file clipboard, drive redirection and sync through UwULock Server (beta) |
 | [UwULock](https://github.com/MinifyX/UwULock-Client) | Password manager for UwULock Server, Vaultwarden and Bitwarden: desktop, Android, iPhone and a browser extension, with an SSH agent and canary items (beta) |
 | [UwUNotes](https://github.com/MinifyX/UwUNotes-Client) | Native text and code editor with Notepad++ manners: tabs, find in files, compare, built-in plugins, SFTP on your servers |
 | [UwUMirror](https://github.com/MinifyX/UwUMirror) | Screen mirroring receiver: AirPlay from iPhone, iPad and Mac, Android over wireless debugging (first beta) |
@@ -60,7 +59,6 @@ Stack: mostly Tauri 2 + React + TypeScript on the front (UwUNotes is native Rust
 | --- | --- |
 | [UwUMail Server](https://github.com/MinifyX/UwUMail-Server) | Self-hosted mail server in one container, with spam filter, admin portal, [webmail](https://github.com/MinifyX/UwUMail-Webmail), parcels and receipts from mail, and an optional news reader for RSS/Atom/JSON feeds |
 | [UwULock Server](https://github.com/MinifyX/UwULock-Server) | Bitwarden-compatible password server like Vaultwarden, with its own web vault and a honeypot; the official Bitwarden apps keep working (beta) |
-| [UwUSync Server](https://github.com/MinifyX/UwUSync-Server) | The sync server for UwUSSH and UwURDP: a dumb, encrypted mailbox that can't read what it stores |
 | [UwUAuth Server](https://github.com/MinifyX/UwUAuth-Server) | Identity server for a family or small office: OIDC, LDAP, SCIM and pairing with the suite (beta) |
 | [UwUStatus](https://github.com/MinifyX/UwUStatus) | Uptime monitoring and status pages, a replacement for Uptime Kuma: many check types, alerts, satellites that check from outside (beta) |
 | [UwUDocs](https://github.com/MinifyX/UwUDocs) | Encrypted document server for invoices, doctor's letters and contracts: recognition without AI, search, intake from UwUMail and scanner folders (in the works) |
